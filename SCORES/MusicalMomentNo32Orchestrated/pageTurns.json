@@ -1,0 +1,19 @@
+[
+  { "time":  21.0, "pageNumber": 2 },
+  { "time":  45.0, "pageNumber": 3 },
+  { "time":  69.0, "pageNumber": 4 },
+  { "time":  84.2, "pageNumber": 5 },
+  { "time":  99.4, "pageNumber": 6 },
+  { "time": 107.2, "pageNumber": 7 },
+  { "time": 121.1, "pageNumber": 8 },
+  { "time": 135.2, "pageNumber": 9 },
+  { "time": 142.9, "pageNumber": 10 },
+  { "time": 155.5, "pageNumber": 11 },
+  { "time": 168.0, "pageNumber": 12 },
+  { "time": 178.5, "pageNumber": 13 },
+  { "time": 188.8, "pageNumber": 14 },
+  { "time": 199.1, "pageNumber": 15 },
+  { "time": 210.6, "pageNumber": 16 },
+  { "time": 228.2, "pageNumber": 17 },
+  { "time": 249.4, "pageNumber": 18 }
+]
